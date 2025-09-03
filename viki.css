@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Text:ital@0;1&family=Encode+Sans+SC:wght@100..900&family=Jersey+25&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+  margin: 0;  
+  padding: 0;
+  font-family: "Encode Sans SC", sans-serif;  
+}
+
+header {
+    background-color: #DAE7EA;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1%;
+}
+
+h1 {
+    color: #3D5568;
+    font-size: 35px;
+    text-align: center;
+    font-family: "DM Serif Text", serif;
+}
+
+.navul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.nava {
+    color: #000000;
+    text-decoration: none;
+    margin-right: 50px;
+}
+
+main {  
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.countener {
+    background-image: url(images/звонок.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-color: rgba(128, 128, 128, 0.384);  
+    border-radius: 10px;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;width: 100%;
+    height: 90vh;
+    color: white;
+}
+
+h2 { 
+    font-family: "DM Serif Text", serif;
+}
+
+p {
+    color: rgb(173, 205, 214);
+}
+
+footer {
+    background-color: #DAE7EA;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1%;
+}
+

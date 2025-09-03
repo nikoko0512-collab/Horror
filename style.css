@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Text:ital@0;1&family=Encode+Sans+SC:wght@100..900&family=Jersey+25&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+  margin: 0;  
+  padding: 0;
+  font-family: "Encode Sans SC", sans-serif;  
+}
+
+header {
+    background-color: #DAE7EA;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1%;
+}
+
+h1 {
+    color: #3D5568;
+    font-size: 35px;
+    text-align: center;
+    font-family: "DM Serif Text", serif;
+    border-top: #000000 solid 5px;
+    border-bottom: #000000 solid 5px;
+}
+
+.navul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.nava {
+    color: #000000;
+    text-decoration: none;
+    margin-right: 50px;
+}
+
+.nava:hover {
+    color:red;
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+main {  
+    background: linear-gradient(270deg,blue,black,white,black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+    padding: 5% 15%;
+}
+
+.conteiner {
+    background-color: rgba(128, 128, 128, 0.76);  
+    border-radius: 10px;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    padding: 5%;
+}
+
+h2 { 
+    font-family: "DM Serif Text", serif;
+    font-size: 55px;
+}
+
+h2::first-letter {
+    color: red;
+    font-size: 70px;
+}
+
+p {
+    color: rgb(173, 205, 214);
+    font-size: 35px;
+    text-align: center;
+}
+
+footer {
+    background-color: #DAE7EA;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1%;
+}
+
